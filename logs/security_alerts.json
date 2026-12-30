@@ -1,0 +1,42 @@
+[
+    {
+        "alert_id": 1,
+        "timestamp": "2026-12-30T17:38:19",
+        "ip_address": "192.168.1.100",
+        "alert_type": "SQL_INJECTION",
+        "severity": "HIGH",
+        "description": "SQL injection signature detected in request."
+    },
+    {
+        "alert_id": 2,
+        "timestamp": "2026-12-30T17:38:19",
+        "ip_address": "192.168.1.101",
+        "alert_type": "XSS",
+        "severity": "HIGH",
+        "description": "Cross-site scripting signature detected."
+    },
+    {
+        "alert_id": 3,
+        "timestamp": "2026-12-30T17:38:19",
+        "ip_address": "192.168.1.102",
+        "alert_type": "RATE_LIMIT",
+        "severity": "MEDIUM",
+        "description": "Request threshold exceeded."
+    },
+    {
+        "alert_id": 4,
+        "timestamp": "2026-12-30T20:07:17",
+        "ip_address": "192.168.1.151",
+        "alert_type": "SQL_INJECTION",
+        "severity": "HIGH",
+        "description": "sql_injection signature detected in request."
+    },
+    {
+        "alert_id": 5,
+        "timestamp": "2026-12-30T20:20:06",
+        "ip_address": "192.168.1.152",
+        "alert_type": "XSS",
+        "severity": "HIGH",
+        "description": "xss signature detected in request."
+    }
+]

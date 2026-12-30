@@ -1,0 +1,34 @@
+{
+    "project": "Custom Payload Encoder & Obfuscation Framework",
+    "generated_at": "2026-12-29 20:44:31",
+    "total_tests": 5,
+    "detected": 1,
+    "not_detected": 4,
+    "results": [
+        {
+            "method": "Original Text",
+            "detected": true,
+            "matches": 1
+        },
+        {
+            "method": "Base64 Representation",
+            "detected": false,
+            "matches": 0
+        },
+        {
+            "method": "ROT13 Representation",
+            "detected": false,
+            "matches": 0
+        },
+        {
+            "method": "Reversed Representation",
+            "detected": false,
+            "matches": 0
+        },
+        {
+            "method": "Escape Representation",
+            "detected": false,
+            "matches": 0
+        }
+    ]
+}

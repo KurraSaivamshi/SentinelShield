@@ -1,0 +1,23 @@
+
+{
+    "project_name": "Custom Payload Encoder & Obfuscation Framework",
+    "version": "1.0",
+    "encoding": {
+        "base64": true,
+        "xor": true,
+        "rot13": true
+    },
+    "obfuscation": {
+        "character_splitting": true,
+        "escape_sequences": true,
+        "random_character_insertion": true
+    },
+    "detection": {
+        "enabled": true,
+        "case_sensitive": false
+    },
+    "reporting": {
+        "generate_json": true,
+        "generate_text": true
+    }
+}

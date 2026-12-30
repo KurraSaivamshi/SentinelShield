@@ -1,0 +1,35 @@
+=======================================================
+CUSTOM PAYLOAD ENCODER - TEST REPORT
+=======================================================
+
+Generated: 2026-12-29 20:44:31.175537
+
+Total Tests: 5
+Detected: 1
+Not Detected: 4
+
+INDIVIDUAL TEST RESULTS
+-------------------------------------------------------
+
+Method: Original Text
+Status: DETECTED
+Matches: 1
+
+Method: Base64 Representation
+Status: NOT DETECTED
+Matches: 0
+
+Method: ROT13 Representation
+Status: NOT DETECTED
+Matches: 0
+
+Method: Reversed Representation
+Status: NOT DETECTED
+Matches: 0
+
+Method: Escape Representation
+Status: NOT DETECTED
+Matches: 0
+
+=======================================================
+END OF REPORT
